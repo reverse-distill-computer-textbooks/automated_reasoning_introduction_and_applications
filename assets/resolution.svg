@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" role="img" aria-labelledby="title">
+<title id="title">Proof replay separates search from checking</title>
+<rect width="800" height="270" rx="18" fill="#eef8f5"/>
+<g fill="#fff" stroke="#346765" stroke-width="2">
+<rect x="25" y="38" width="220" height="65" rx="8"/>
+<rect x="25" y="165" width="220" height="65" rx="8"/>
+<rect x="290" y="96" width="220" height="78" rx="8"/>
+<rect x="555" y="96" width="220" height="78" rx="8"/></g>
+<g fill="none" stroke="#346765" stroke-width="3"><path d="M245 70l38 56 M245 198l38-54 M510 135h39"/></g>
+<g fill="#346765"><path d="M281 116l9 18-19-4z"/><path d="M270 145l20-8-8 20z"/><path d="M542 128l12 7-12 7z"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#183739">
+<text x="135" y="62" font-size="20">Premise 1</text><text x="135" y="87" font-size="20">p ∨ q</text>
+<text x="135" y="189" font-size="20">Premise 2</text><text x="135" y="214" font-size="20">¬p ∨ r</text>
+<text x="400" y="125" font-size="20">Resolve on p</text><text x="400" y="155" font-size="25">q ∨ r</text>
+<text x="665" y="125" font-size="20">Replay step</text><text x="665" y="155" font-size="16">Validate parents and pivot</text></g></svg>

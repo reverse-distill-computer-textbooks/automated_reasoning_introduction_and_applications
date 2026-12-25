@@ -1,0 +1,107 @@
+[
+  {
+    "file": "README.md",
+    "title": "Automated Reasoning: Introduction and Applications",
+    "part": "Start"
+  },
+  {
+    "file": "CHAPTERS.md",
+    "title": "Chapter index",
+    "part": "Start"
+  },
+  {
+    "file": "ch01.md",
+    "title": "Chapter 1 · The purpose of automated deduction",
+    "part": "Foundations · Guide grouping"
+  },
+  {
+    "file": "ch02.md",
+    "title": "Chapter 2 · Learning logical notation through examples",
+    "part": "Foundations · Guide grouping"
+  },
+  {
+    "file": "ch03.md",
+    "title": "Chapter 3 · Small constraint puzzles",
+    "part": "Foundations · Guide grouping"
+  },
+  {
+    "file": "ch04.md",
+    "title": "Chapter 4 · Alternative encodings and equality reasoning",
+    "part": "Foundations · Guide grouping"
+  },
+  {
+    "file": "ch05.md",
+    "title": "Chapter 5 · Larger puzzles and constraint search",
+    "part": "Foundations · Guide grouping"
+  },
+  {
+    "file": "ch06.md",
+    "title": "Chapter 6 · Organizing the formal reasoning process",
+    "part": "Foundations · Guide grouping"
+  },
+  {
+    "file": "ch07.md",
+    "title": "Chapter 7 · Logical circuit construction",
+    "part": "Circuit reasoning · Guide grouping"
+  },
+  {
+    "file": "ch08.md",
+    "title": "Chapter 8 · Checking circuit correctness",
+    "part": "Circuit reasoning · Guide grouping"
+  },
+  {
+    "file": "ch09.md",
+    "title": "Chapter 9 · Automated investigation of mathematics",
+    "part": "Applications · Guide grouping"
+  },
+  {
+    "file": "ch10.md",
+    "title": "Chapter 10 · Experiments in formal logic",
+    "part": "Applications · Guide grouping"
+  },
+  {
+    "file": "ch11.md",
+    "title": "Chapter 11 · Reasoning about timed state machines",
+    "part": "Applications · Guide grouping"
+  },
+  {
+    "file": "ch12.md",
+    "title": "Chapter 12 · Debugging and proving programs",
+    "part": "Applications · Guide grouping"
+  },
+  {
+    "file": "ch13.md",
+    "title": "Chapter 13 · Research questions and reproducible experiments",
+    "part": "Applications · Guide grouping"
+  },
+  {
+    "file": "ch14.md",
+    "title": "Chapter 14 · Logic programming with Prolog",
+    "part": "Reasoning tools · Guide grouping"
+  },
+  {
+    "file": "ch15.md",
+    "title": "Chapter 15 · Formal foundations of search and deduction",
+    "part": "Reasoning tools · Guide grouping"
+  },
+  {
+    "file": "ch16.md",
+    "title": "Chapter 16 · Getting started with the historical OTTER workflow",
+    "part": "Reasoning tools · Guide grouping"
+  },
+  {
+    "file": "ch17.md",
+    "title": "Chapter 17 · Judgment in automated reasoning",
+    "part": "Reasoning tools · Guide grouping"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable Python and Rust resolution lab",
+    "part": "Practice"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and scope",
+    "part": "Practice"
+  }
+]
